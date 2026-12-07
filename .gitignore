@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+.sites-runtime/
+.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.log
+*.sqlite
+*.sqlite3
+*.db

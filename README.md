@@ -28,7 +28,7 @@ WorkTracker began as a personal productivity project in August 2026. It combines
 
 ## Source and setup status
 
-The version 63 source export has been recovered. Full source import is pending. Once imported, consult `MIGRATION.md` and the original hosting documentation for environment setup.
+This repository contains the version 63 source export. See [MIGRATION.md](MIGRATION.md) and [HOSTING.md](HOSTING.md) for environment setup and original hosting documentation.
 
 The original application was hosted behind a private authentication gateway. A standalone deployment requires equivalent server-verified authentication, maintenance-route authorization, a fresh database, and private integration configuration. Do not deploy the exported Worker directly to the public internet.
 
